@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nusantara Resto — Beranda</title>
+  <link href="output.css" rel="stylesheet" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body class="font-primary text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-xl"><span class="text-brand-600">Nusantara</span> Resto</a>
+      <nav id="navMenu" class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="index.html" class="text-brand-600 font-semibold">Beranda</a>
+        <a href="about.html" class="hover:text-brand-600">Tentang</a>
+        <a href="contact.php" class="hover:text-brand-600">Kontak</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden text-brand-700 text-2xl">☰</button>
+      <a href="contact.php" class="hidden md:inline-block rounded-full bg-brand-600 px-4 py-2 text-white text-sm font-semibold hover:bg-brand-700">
+        Reservasi
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-brand-50 to-white py-20 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <p class="uppercase tracking-widest text-brand-600 font-semibold text-sm">Sejak 2025</p>
+      <h1 class="mt-3 font-serif text-5xl text-slate-900 leading-tight">
+        Cita Rasa <span class="text-brand-600">Nusantara</span> yang Hangat
+      </h1>
+      <p class="mt-4 text-slate-600 text-lg">
+        Hidangan khas Indonesia dengan bahan segar lokal, suasana nyaman, dan pelayanan ramah.
+      </p>
+
+      <!-- Tombol di tengah -->
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="contact.php" 
+           class="rounded-full bg-brand-600 px-8 py-3 text-white font-semibold hover:bg-brand-700 shadow-md transition">
+           Reservasi Sekarang
+        </a>
+        <a href="about.html" 
+           class="rounded-full ring-1 ring-slate-300 px-8 py-3 font-semibold hover:bg-slate-50 shadow-sm transition">
+           Tentang Kami
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Favorit -->
+  <section class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="font-serif text-3xl text-slate-900 text-center">Menu Favorit</h2>
+      <p class="mt-2 text-slate-600 text-center">Racikan khas rumah yang naik kelas.</p>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="rounded-2xl bg-white p-6 shadow hover:shadow-lg transition">
+          <img src="img/menu1.jpg" class="aspect-[4/3] rounded-xl object-cover w-full">
+          <h3 class="mt-4 font-semibold text-lg">Nasi Ayam Bakar Madu</h3>
+          <p class="text-slate-600 text-sm mt-1">Ayam bakar bumbu madu, sambal ijo, lalapan.</p>
+          <div class="mt-3 font-bold text-brand-600">Rp28.000</div>
+        </article>
+        <article class="rounded-2xl bg-white p-6 shadow hover:shadow-lg transition">
+          <img src="img/menu2.jpg" class="aspect-[4/3] rounded-xl object-cover w-full">
+          <h3 class="mt-4 font-semibold text-lg">Sate Maranggi</h3>
+          <p class="text-slate-600 text-sm mt-1">Sate sapi bumbu khas, acar tomat segar.</p>
+          <div class="mt-3 font-bold text-brand-600">Rp35.000</div>
+        </article>
+        <article class="rounded-2xl bg-white p-6 shadow hover:shadow-lg transition">
+          <img src="img/menu3.jpg" class="aspect-[4/3] rounded-xl object-cover w-full">
+          <h3 class="mt-4 font-semibold text-lg">Gurame Bakar Madu</h3>
+          <p class="text-slate-600 text-sm mt-1">Gurame renyah, kuah acar kuning segar.</p>
+          <div class="mt-3 font-bold text-brand-600">Rp48.000</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t border-slate-200 text-center text-slate-600">
+    © 2025 Nusantara Resto. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

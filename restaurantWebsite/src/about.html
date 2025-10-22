@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tentang Kami - Nusantara Resto</title>
+  <link href="output.css" rel="stylesheet" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="font-primary text-slate-800 antialiased">
+
+  <!-- 🔹 Navbar Global -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-xl"><span class="text-brand-600">Nusantara</span> Resto</a>
+      <nav id="navMenu" class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="index.html" class="hover:text-brand-600">Beranda</a>
+        <a href="about.html" class="text-brand-600 font-semibold">Tentang</a>
+        <a href="contact.php" class="hover:text-brand-600">Kontak</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden text-brand-700 text-2xl">☰</button>
+      <a href="contact.php" class="hidden md:inline-block rounded-full bg-brand-600 px-4 py-2 text-white text-sm font-semibold hover:bg-brand-700">
+        Reservasi
+      </a>
+    </div>
+  </header>
+
+  <!-- 🔹 About Section -->
+  <section class="py-20 px-8 max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+    <img src="img/about.jpg" class="rounded-3xl shadow-lg">
+    <div>
+      <h1 class="font-serif text-4xl text-slate-900 mb-4">Tentang Kami</h1>
+      <p class="text-slate-600 mb-4">
+        Berdiri sejak 2025 di Malang, Nusantara Resto menghadirkan hidangan khas Indonesia dari resep tradisional yang diwariskan turun-temurun. 
+        Kami percaya bahwa makanan bukan hanya soal rasa, tapi juga tentang kebersamaan dan cerita di setiap sajian.
+      </p>
+      <ul class="space-y-2 text-slate-700">
+        <li>🍛 Menggunakan bahan segar dari petani lokal</li>
+        <li>👨‍🍳 Tim koki berpengalaman</li>
+        <li>🏡 Tempat nyaman & ramah keluarga</li>
+      </ul>
+      <a href="contact.php" class="mt-6 inline-block bg-brand-600 text-white px-5 py-3 rounded-full font-semibold hover:bg-brand-700">
+        Hubungi Kami
+      </a>
+    </div>
+  </section>
+
+  <!-- 🔹 Footer -->
+  <footer class="py-10 border-t border-slate-200 text-center text-slate-600">
+    © 2025 Nusantara Resto. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
